@@ -8,6 +8,9 @@
 
 ## 教材の構成
 
+最終作動確認
+https://www.youtube.com/watch?v=ZWIYLCBQ9Ps
+
 ```text
 .
 ├── notebooks/01_roboops_workshop.ipynb  # 講義本編
